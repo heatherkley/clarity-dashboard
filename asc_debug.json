@@ -1,19 +1,19 @@
 {
-  "generated": "2026-11-29T16:03:07.201043Z",
+  "generated": "2026-11-30T19:59:51.449316Z",
   "apps": {
     "Shift": {
       "pending": false,
-      "installs": 38,
+      "installs": 425,
       "daily_count": 2,
       "daily_sample": {
-        "2026-10-23": 13,
-        "2026-10-24": 25
+        "2026-10-24": 25,
+        "2026-10-25": 400
       },
       "instance_states": [
         {
-          "id": "81b86ca7-a855-4139-bed8-89d6465f7287",
+          "id": "2fea1079-3ad5-43b8-8361-883b2ffac031",
           "gran": "DAILY",
-          "processingDate": "2026-10-25",
+          "processingDate": "2026-10-26",
           "report_id": "r3-64a02ffa-47fb-4453-8868-c31cbb5e56b9",
           "report_type": "?",
           "all_attr_keys": [
@@ -22,7 +22,7 @@
           ],
           "segments_http": 200,
           "segments_count": 1,
-          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"b07e9968-226f-4294-ac0c-9e9da735294e\",\n    \"attributes\" : {\n      \"checksum\" : \"e6bca4fd50272d9fef53867e82ba1d14\",\n      \"sizeInBytes\" : 983,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6745610776/aa_downloads/daily/ongoing/20261025/1792923247513/2qplc1d3luvdh.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226745610776_App%20Downloads%20Standard_Daily_2026-10-25_b07e9968-226f-4294-ac"
+          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"d6220330-ecb7-48d1-9a02-7d9584d117f7\",\n    \"attributes\" : {\n      \"checksum\" : \"e67e9b61ab62e0304282296cba1db8e1\",\n      \"sizeInBytes\" : 1331,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6745610776/aa_downloads/daily/ongoing/20261026/1793009674990/1obnabd68ch86.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226745610776_App%20Downloads%20Standard_Daily_2026-10-26_d6220330-ecb7-48d1-9"
         }
       ],
       "tsv_columns": [
@@ -40,31 +40,31 @@
         "Counts"
       ],
       "tsv_first_row": {
-        "Date": "2026-10-24",
+        "Date": "2026-10-25",
         "App Name": "Shift: The Irish Cultural App",
         "App Apple Identifier": "6745610776",
-        "Download Type": "Auto-update",
+        "Download Type": "First-time download",
         "App Version": "1.1.40",
         "Device": "iPhone",
-        "Platform Version": "iOS 26.5",
+        "Platform Version": "iOS 27.0",
         "Source Type": "App Store search",
-        "Page Type": "No page",
+        "Page Type": "Product page",
         "Pre-Order": ""
       }
     },
     "Today's Front Pages": {
       "pending": false,
-      "installs": 5,
+      "installs": 4,
       "daily_count": 2,
       "daily_sample": {
-        "2026-10-23": 3,
-        "2026-10-24": 2
+        "2026-10-24": 2,
+        "2026-10-25": 2
       },
       "instance_states": [
         {
-          "id": "cd951582-e5f7-4100-856f-f4b59f599d33",
+          "id": "94ddd051-fd5a-4d22-9933-aab44675d665",
           "gran": "DAILY",
-          "processingDate": "2026-10-25",
+          "processingDate": "2026-10-26",
           "report_id": "r3-6d93213b-35da-474b-b6a5-254b01a99fd8",
           "report_type": "?",
           "all_attr_keys": [
@@ -73,7 +73,7 @@
           ],
           "segments_http": 200,
           "segments_count": 1,
-          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"7d5f6cfd-a331-44df-b882-f160651ff319\",\n    \"attributes\" : {\n      \"checksum\" : \"9eff099b8cf824b537036e2d25a0e9dc\",\n      \"sizeInBytes\" : 671,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/418572455/aa_downloads/daily/ongoing/20261025/1792923247513/38htqj1741320.csv.gz?response-content-disposition=attachment%3B%20filename%3D%22418572455_App%20Downloads%20Standard_Daily_2026-10-25_7d5f6cfd-a331-44df-b882"
+          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"a3202d2f-2638-41e9-a990-572e1d75600b\",\n    \"attributes\" : {\n      \"checksum\" : \"b3c1d99f52aad19fc0360d5a05ecb97e\",\n      \"sizeInBytes\" : 620,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/418572455/aa_downloads/daily/ongoing/20261026/1793009674990/263vot19meksl.csv.gz?response-content-disposition=attachment%3B%20filename%3D%22418572455_App%20Downloads%20Standard_Daily_2026-10-26_a3202d2f-2638-41e9-a990"
         }
       ],
       "tsv_columns": [
@@ -91,15 +91,15 @@
         "Counts"
       ],
       "tsv_first_row": {
-        "Date": "2026-10-24",
+        "Date": "2026-10-25",
         "App Name": "Today's Front Pages",
         "App Apple Identifier": "418572455",
-        "Download Type": "Manual update",
-        "App Version": "4.1.11",
-        "Device": "iPad",
-        "Platform Version": "iOS 27.0",
-        "Source Type": "Unavailable",
-        "Page Type": "No page",
+        "Download Type": "Redownload",
+        "App Version": "3.2.6",
+        "Device": "Desktop",
+        "Platform Version": "macOS 13.3",
+        "Source Type": "App referrer",
+        "Page Type": "Product page",
         "Pre-Order": ""
       }
     },
@@ -110,9 +110,9 @@
       "daily_sample": {},
       "instance_states": [
         {
-          "id": "d2d13467-1db1-480e-9da0-478c8e078973",
+          "id": "125c430c-3b69-41cc-9f9f-566542b05828",
           "gran": "DAILY",
-          "processingDate": "2026-10-25",
+          "processingDate": "2026-10-26",
           "report_id": "r3-58b88a60-b77e-4c3a-b82e-68f574e14624",
           "report_type": "?",
           "all_attr_keys": [
@@ -121,7 +121,7 @@
           ],
           "segments_http": 200,
           "segments_count": 1,
-          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"c520e0bd-5dca-4c13-b9a0-00d99be5d7d5\",\n    \"attributes\" : {\n      \"checksum\" : \"92ebe28082a5c4d430140e5f890f18be\",\n      \"sizeInBytes\" : 303,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6478132244/aa_downloads/daily/ongoing/20261025/1792923247513/1qta610rms5td.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226478132244_App%20Downloads%20Standard_Daily_2026-10-25_c520e0bd-5dca-4c13-b9"
+          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"39344267-204e-48f4-8fa6-d7818b2e5308\",\n    \"attributes\" : {\n      \"checksum\" : \"7334bfa29b1c300df27dbb098eee899d\",\n      \"sizeInBytes\" : 291,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6478132244/aa_downloads/daily/ongoing/20261026/1793009674990/ofc4b0u99no2.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226478132244_App%20Downloads%20Standard_Daily_2026-10-26_39344267-204e-48f4-8fa"
         }
       ],
       "tsv_columns": [
@@ -139,14 +139,14 @@
         "Counts"
       ],
       "tsv_first_row": {
-        "Date": "2026-10-23",
+        "Date": "2026-10-25",
         "App Name": "P3: Pulse of Perseverance",
         "App Apple Identifier": "6478132244",
-        "Download Type": "Auto-update",
+        "Download Type": "Restore",
         "App Version": "2.0.1",
         "Device": "iPhone",
         "Platform Version": "iOS 26.6",
-        "Source Type": "App Store search",
+        "Source Type": "App referrer",
         "Page Type": "Product page",
         "Pre-Order": ""
       }
@@ -162,17 +162,16 @@
     },
     "Self Speak": {
       "pending": false,
-      "installs": 4,
-      "daily_count": 2,
+      "installs": 1,
+      "daily_count": 1,
       "daily_sample": {
-        "2026-10-23": 3,
         "2026-10-24": 1
       },
       "instance_states": [
         {
-          "id": "1cf355ee-99a3-404f-804f-5779f44aa789",
+          "id": "8fdd1e4e-1b19-469a-9c11-5e8ed82610b8",
           "gran": "DAILY",
-          "processingDate": "2026-10-25",
+          "processingDate": "2026-10-26",
           "report_id": "r3-bb5670e3-0394-4a92-aeb8-325e2d3c6683",
           "report_type": "?",
           "all_attr_keys": [
@@ -181,7 +180,7 @@
           ],
           "segments_http": 200,
           "segments_count": 1,
-          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"a3071317-7c06-4e48-b691-0eeb43b19d59\",\n    \"attributes\" : {\n      \"checksum\" : \"dec5e8d910f92185eb4fea48aa6087ff\",\n      \"sizeInBytes\" : 263,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6504500031/aa_downloads/daily/ongoing/20261025/1792923247513/1u1st68sg0rmo.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226504500031_App%20Downloads%20Standard_Daily_2026-10-25_a3071317-7c06-4e48-b6"
+          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"5558cce3-a96a-43a6-8bb6-859bc52fe159\",\n    \"attributes\" : {\n      \"checksum\" : \"5ac71925de0d50021a5fb6e6561fd46a\",\n      \"sizeInBytes\" : 238,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6504500031/aa_downloads/daily/ongoing/20261026/1793009674990/rjurg8v2edhd.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226504500031_App%20Downloads%20Standard_Daily_2026-10-26_5558cce3-a96a-43a6-8bb"
         }
       ],
       "tsv_columns": [
