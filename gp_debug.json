@@ -5,38 +5,38 @@
     {
       "group": "Shift",
       "status": "ok",
-      "installs": 88,
-      "days": 6
+      "installs": 116,
+      "days": 7
     },
     {
       "group": "Today's Front Pages",
       "status": "ok",
-      "installs": 32,
-      "days": 6
+      "installs": 42,
+      "days": 7
     },
     {
       "group": "P3",
       "status": "ok",
       "installs": 12,
-      "days": 6
+      "days": 7
     },
     {
       "group": "Quiet Collection",
       "status": "ok",
-      "installs": 108,
-      "days": 6
+      "installs": 130,
+      "days": 7
     },
     {
       "group": "Self Speak",
       "status": "ok",
-      "installs": 144,
-      "days": 6
+      "installs": 146,
+      "days": 7
     },
     {
       "group": "Footsteps with Jesus",
       "status": "ok",
-      "installs": 10,
-      "days": 6
+      "installs": 20,
+      "days": 7
     }
   ]
 }
