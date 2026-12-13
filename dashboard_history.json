@@ -7524,6 +7524,14 @@
         "revenue": 46.9,
         "subscribers": 15,
         "trials": 1
+      },
+      "2026-12-13": {
+        "churn_rate": 0.0,
+        "churned": 0,
+        "mrr": 76.1,
+        "revenue": 39.9,
+        "subscribers": 15,
+        "trials": 1
       }
     },
     "Shift": {
@@ -9616,6 +9624,14 @@
         "revenue": 2186.0,
         "subscribers": 173,
         "trials": 53
+      },
+      "2026-12-13": {
+        "churn_rate": 0.0,
+        "churned": 0,
+        "mrr": 1983.0,
+        "revenue": 2242.8,
+        "subscribers": 174,
+        "trials": 51
       }
     }
   }
