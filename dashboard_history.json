@@ -1014,8 +1014,8 @@
         "users": 9
       },
       "2026-12-16": {
-        "sessions": 15,
-        "users": 12
+        "sessions": 18,
+        "users": 15
       }
     },
     "P3": {
@@ -2459,7 +2459,7 @@
       },
       "2026-12-16": {
         "sessions": 225,
-        "users": 207
+        "users": 202
       }
     },
     "Self Speak": {
@@ -4414,8 +4414,8 @@
         "users": 56
       },
       "2026-12-16": {
-        "sessions": 57,
-        "users": 41
+        "sessions": 68,
+        "users": 43
       }
     },
     "Today's Front Pages": {
@@ -5460,8 +5460,8 @@
         "users": 2476
       },
       "2026-12-16": {
-        "sessions": 3461,
-        "users": 3153
+        "sessions": 3152,
+        "users": 2857
       }
     }
   },
@@ -9695,7 +9695,7 @@
         "mrr": 2001.9,
         "revenue": 2153.7,
         "subscribers": 176,
-        "trials": 49
+        "trials": 48
       }
     }
   }
