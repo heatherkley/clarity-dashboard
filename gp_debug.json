@@ -18,25 +18,25 @@
       "group": "P3",
       "status": "ok",
       "installs": 18,
-      "days": 12
+      "days": 13
     },
     {
       "group": "Quiet Collection",
       "status": "ok",
-      "installs": 194,
-      "days": 12
+      "installs": 200,
+      "days": 13
     },
     {
       "group": "Self Speak",
       "status": "ok",
-      "installs": 156,
-      "days": 12
+      "installs": 158,
+      "days": 13
     },
     {
       "group": "Footsteps with Jesus",
       "status": "ok",
-      "installs": 32,
-      "days": 12
+      "installs": 36,
+      "days": 13
     }
   ]
 }
