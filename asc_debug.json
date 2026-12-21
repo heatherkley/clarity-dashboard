@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-20T13:04:23.126183Z",
+  "generated": "2026-12-21T16:41:48.468577Z",
   "apps": {
     "Shift": {
       "pending": false,
-      "installs": 90,
+      "installs": 74,
       "daily_count": 2,
       "daily_sample": {
-        "2026-11-13": 50,
-        "2026-11-14": 40
+        "2026-11-14": 40,
+        "2026-11-15": 34
       },
       "instance_states": [
         {
-          "id": "296e2acc-4d38-4c09-9fd6-767454af2c2e",
+          "id": "da5716a2-8c0f-4899-9c7a-e1701cdeaf70",
           "gran": "DAILY",
-          "processingDate": "2026-11-15",
+          "processingDate": "2026-11-16",
           "report_id": "r3-64a02ffa-47fb-4453-8868-c31cbb5e56b9",
           "report_type": "?",
           "all_attr_keys": [
@@ -22,58 +22,7 @@
           ],
           "segments_http": 200,
           "segments_count": 1,
-          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"21786206-0c9b-42c8-93bc-856206880c01\",\n    \"attributes\" : {\n      \"checksum\" : \"e184911227298ba4b8ae9ae62aaf2158\",\n      \"sizeInBytes\" : 1583,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6745610776/aa_downloads/daily/ongoing/20261115/1794741226108/7vbcv48prn94k.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226745610776_App%20Downloads%20Standard_Daily_2026-11-15_21786206-0c9b-42c8-9"
-        }
-      ],
-      "tsv_columns": [
-        "Date",
-        "App Name",
-        "App Apple Identifier",
-        "Download Type",
-        "App Version",
-        "Device",
-        "Platform Version",
-        "Source Type",
-        "Page Type",
-        "Pre-Order",
-        "Territory",
-        "Counts"
-      ],
-      "tsv_first_row": {
-        "Date": "2026-11-13",
-        "App Name": "Shift: The Irish Cultural App",
-        "App Apple Identifier": "6745610776",
-        "Download Type": "Auto-update",
-        "App Version": "1.2.4",
-        "Device": "iPhone",
-        "Platform Version": "iOS 26.6",
-        "Source Type": "App Store search",
-        "Page Type": "No page",
-        "Pre-Order": ""
-      }
-    },
-    "Today's Front Pages": {
-      "pending": false,
-      "installs": 5,
-      "daily_count": 2,
-      "daily_sample": {
-        "2026-11-13": 1,
-        "2026-11-14": 4
-      },
-      "instance_states": [
-        {
-          "id": "654fa2f5-6508-4b29-a08a-6f7e2a120404",
-          "gran": "DAILY",
-          "processingDate": "2026-11-15",
-          "report_id": "r3-6d93213b-35da-474b-b6a5-254b01a99fd8",
-          "report_type": "?",
-          "all_attr_keys": [
-            "granularity",
-            "processingDate"
-          ],
-          "segments_http": 200,
-          "segments_count": 1,
-          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"3de1124d-ee2a-4c36-918f-cb22013a5195\",\n    \"attributes\" : {\n      \"checksum\" : \"374181725ed02b9300c3ef1ff02e419f\",\n      \"sizeInBytes\" : 1420,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/418572455/aa_downloads/daily/ongoing/20261115/1794741226108/d3ldlst9pcp3.csv.gz?response-content-disposition=attachment%3B%20filename%3D%22418572455_App%20Downloads%20Standard_Daily_2026-11-15_3de1124d-ee2a-4c36-918f"
+          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"2c5297cd-b223-49bc-921d-6464e729971e\",\n    \"attributes\" : {\n      \"checksum\" : \"9eb6e1646769a659f89e09b33d09c37a\",\n      \"sizeInBytes\" : 1371,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6745610776/aa_downloads/daily/ongoing/20261116/1794827635825/2f76nf0se49k9.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226745610776_App%20Downloads%20Standard_Daily_2026-11-16_2c5297cd-b223-49bc-9"
         }
       ],
       "tsv_columns": [
@@ -92,31 +41,31 @@
       ],
       "tsv_first_row": {
         "Date": "2026-11-14",
-        "App Name": "Today's Front Pages",
-        "App Apple Identifier": "418572455",
-        "Download Type": "Auto-update",
-        "App Version": "4.1.14",
+        "App Name": "Shift: The Irish Cultural App",
+        "App Apple Identifier": "6745610776",
+        "Download Type": "First-time download",
+        "App Version": "1.2.4",
         "Device": "iPhone",
-        "Platform Version": "iOS 26.6",
-        "Source Type": "App referrer",
-        "Page Type": "Store sheet",
+        "Platform Version": "iOS 27.2",
+        "Source Type": "App Store search",
+        "Page Type": "No page",
         "Pre-Order": ""
       }
     },
-    "P3": {
+    "Today's Front Pages": {
       "pending": false,
-      "installs": 3,
+      "installs": 9,
       "daily_count": 2,
       "daily_sample": {
-        "2026-11-13": 1,
-        "2026-11-14": 2
+        "2026-11-14": 4,
+        "2026-11-15": 5
       },
       "instance_states": [
         {
-          "id": "62e9bd68-9fe7-43c1-9a1c-e9e8b6fd3ab9",
+          "id": "625f75d2-8059-41dc-8cc7-3993c81ba8c7",
           "gran": "DAILY",
-          "processingDate": "2026-11-15",
-          "report_id": "r3-58b88a60-b77e-4c3a-b82e-68f574e14624",
+          "processingDate": "2026-11-16",
+          "report_id": "r3-6d93213b-35da-474b-b6a5-254b01a99fd8",
           "report_type": "?",
           "all_attr_keys": [
             "granularity",
@@ -124,7 +73,7 @@
           ],
           "segments_http": 200,
           "segments_count": 1,
-          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"7a90110e-4f4d-42e9-850e-25f207941dfa\",\n    \"attributes\" : {\n      \"checksum\" : \"c5176010471b3eaad80d42069b8fff73\",\n      \"sizeInBytes\" : 578,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6478132244/aa_downloads/daily/ongoing/20261115/1794741226108/6vf1p3shskfkg.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226478132244_App%20Downloads%20Standard_Daily_2026-11-15_7a90110e-4f4d-42e9-85"
+          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"46f106a4-ee95-44bb-a584-73a01bf63738\",\n    \"attributes\" : {\n      \"checksum\" : \"3ab65a1ea5e700a46be9f5d4cff1d59d\",\n      \"sizeInBytes\" : 1413,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/418572455/aa_downloads/daily/ongoing/20261116/1794827635825/2svf60kvs6d8o.csv.gz?response-content-disposition=attachment%3B%20filename%3D%22418572455_App%20Downloads%20Standard_Daily_2026-11-16_46f106a4-ee95-44bb-a58"
         }
       ],
       "tsv_columns": [
@@ -142,15 +91,65 @@
         "Counts"
       ],
       "tsv_first_row": {
-        "Date": "2026-11-13",
+        "Date": "2026-11-15",
+        "App Name": "Today's Front Pages",
+        "App Apple Identifier": "418572455",
+        "Download Type": "Auto-update",
+        "App Version": "4.1.14",
+        "Device": "iPad",
+        "Platform Version": "iOS 26.7",
+        "Source Type": "App Store search",
+        "Page Type": "Product page",
+        "Pre-Order": ""
+      }
+    },
+    "P3": {
+      "pending": false,
+      "installs": 2,
+      "daily_count": 1,
+      "daily_sample": {
+        "2026-11-14": 2
+      },
+      "instance_states": [
+        {
+          "id": "619c784f-49e5-4111-bdf0-c9ea4e86810a",
+          "gran": "DAILY",
+          "processingDate": "2026-11-16",
+          "report_id": "r3-58b88a60-b77e-4c3a-b82e-68f574e14624",
+          "report_type": "?",
+          "all_attr_keys": [
+            "granularity",
+            "processingDate"
+          ],
+          "segments_http": 200,
+          "segments_count": 1,
+          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"a9d86958-dc16-48f5-9e5a-3c66f8f5398a\",\n    \"attributes\" : {\n      \"checksum\" : \"eff167dfd2bdac9f4a57ebea7afb448c\",\n      \"sizeInBytes\" : 911,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6478132244/aa_downloads/daily/ongoing/20261116/1794827635825/1farhekkf1g45.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226478132244_App%20Downloads%20Standard_Daily_2026-11-16_a9d86958-dc16-48f5-9e"
+        }
+      ],
+      "tsv_columns": [
+        "Date",
+        "App Name",
+        "App Apple Identifier",
+        "Download Type",
+        "App Version",
+        "Device",
+        "Platform Version",
+        "Source Type",
+        "Page Type",
+        "Pre-Order",
+        "Territory",
+        "Counts"
+      ],
+      "tsv_first_row": {
+        "Date": "2026-11-14",
         "App Name": "Pulse Launch: College & Career",
         "App Apple Identifier": "6478132244",
-        "Download Type": "Manual update",
-        "App Version": "",
+        "Download Type": "Auto-update",
+        "App Version": "2.0.4",
         "Device": "iPhone",
-        "Platform Version": "iOS 18.4",
-        "Source Type": "App Store search",
-        "Page Type": "No page",
+        "Platform Version": "iOS 27.3",
+        "Source Type": "Web referrer",
+        "Page Type": "Product page",
         "Pre-Order": ""
       }
     },
@@ -161,9 +160,9 @@
       "daily_sample": {},
       "instance_states": [
         {
-          "id": "f98a3d36-b351-485b-aae3-226c70751354",
+          "id": "d0ebf7af-06cb-435e-918b-ebe7a4d07f21",
           "gran": "DAILY",
-          "processingDate": "2026-11-15",
+          "processingDate": "2026-11-16",
           "report_id": "r3-9b94ca4b-babf-4a18-8250-d59d4d784ad1",
           "report_type": "?",
           "all_attr_keys": [
@@ -172,7 +171,7 @@
           ],
           "segments_http": 200,
           "segments_count": 1,
-          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"1fca0456-bfc9-4685-982f-7c900647f004\",\n    \"attributes\" : {\n      \"checksum\" : \"914a4d0c688323cbc64d90658151ffef\",\n      \"sizeInBytes\" : 311,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6702027471/aa_downloads/daily/ongoing/20261115/1794741226108/7q54nr4oi57ab.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226702027471_App%20Downloads%20Standard_Daily_2026-11-15_1fca0456-bfc9-4685-98"
+          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"670f8636-6c6c-4eda-bd76-d1498d15b1ed\",\n    \"attributes\" : {\n      \"checksum\" : \"766b4abd0e1f416c496312b44e30a685\",\n      \"sizeInBytes\" : 282,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6702027471/aa_downloads/daily/ongoing/20261116/1794827635825/2a0ug5sr4i7q0.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226702027471_App%20Downloads%20Standard_Daily_2026-11-16_670f8636-6c6c-4eda-bd"
         }
       ],
       "tsv_columns": [
@@ -190,15 +189,15 @@
         "Counts"
       ],
       "tsv_first_row": {
-        "Date": "2026-11-13",
+        "Date": "2026-11-15",
         "App Name": "Footsteps with Jesus",
         "App Apple Identifier": "6702027471",
-        "Download Type": "Auto-update",
+        "Download Type": "Restore",
         "App Version": "1.1.11",
         "Device": "iPhone",
-        "Platform Version": "iOS 26.5",
-        "Source Type": "App Store browse",
-        "Page Type": "Store sheet",
+        "Platform Version": "iOS 27.0",
+        "Source Type": "App Store search",
+        "Page Type": "Product page",
         "Pre-Order": ""
       }
     },
@@ -207,14 +206,14 @@
       "installs": 5,
       "daily_count": 2,
       "daily_sample": {
-        "2026-11-13": 3,
-        "2026-11-14": 2
+        "2026-11-14": 2,
+        "2026-11-15": 3
       },
       "instance_states": [
         {
-          "id": "1eebc8e3-a701-4ddf-b76c-7d37b71ad884",
+          "id": "d6ac0660-e29e-4494-b74f-4f6576866086",
           "gran": "DAILY",
-          "processingDate": "2026-11-15",
+          "processingDate": "2026-11-16",
           "report_id": "r3-bb5670e3-0394-4a92-aeb8-325e2d3c6683",
           "report_type": "?",
           "all_attr_keys": [
@@ -223,7 +222,7 @@
           ],
           "segments_http": 200,
           "segments_count": 1,
-          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"8f2c6fd0-2175-4e50-95a0-128c31712d6c\",\n    \"attributes\" : {\n      \"checksum\" : \"ea4daca09ec339ce66407fac5f83ee56\",\n      \"sizeInBytes\" : 410,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6504500031/aa_downloads/daily/ongoing/20261115/1794741226108/72jkg94ilp5dr.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226504500031_App%20Downloads%20Standard_Daily_2026-11-15_8f2c6fd0-2175-4e50-95"
+          "segments_body": "{\n  \"data\" : [ {\n    \"type\" : \"analyticsReportSegments\",\n    \"id\" : \"fa1fd6b1-b112-4779-9f7e-1d87b70c6b30\",\n    \"attributes\" : {\n      \"checksum\" : \"8217b80e083be39595594fa03c4b6147\",\n      \"sizeInBytes\" : 374,\n      \"url\" : \"https://asp-us-west-2.s3.us-west-2.amazonaws.com/reports/6504500031/aa_downloads/daily/ongoing/20261116/1794827635825/1ife8jsl865tg.csv.gz?response-content-disposition=attachment%3B%20filename%3D%226504500031_App%20Downloads%20Standard_Daily_2026-11-16_fa1fd6b1-b112-4779-9f"
         }
       ],
       "tsv_columns": [
@@ -241,15 +240,15 @@
         "Counts"
       ],
       "tsv_first_row": {
-        "Date": "2026-11-13",
+        "Date": "2026-11-15",
         "App Name": "SelfSpeak Voice Affirmations",
         "App Apple Identifier": "6504500031",
-        "Download Type": "Auto-update",
+        "Download Type": "Restore",
         "App Version": "1.0.32",
         "Device": "iPhone",
-        "Platform Version": "iOS 26.6",
-        "Source Type": "App Store search",
-        "Page Type": "No page",
+        "Platform Version": "iOS 27.2",
+        "Source Type": "Web referrer",
+        "Page Type": "Product page",
         "Pre-Order": ""
       }
     }
