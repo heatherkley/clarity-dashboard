@@ -5,20 +5,20 @@
     {
       "group": "Shift",
       "status": "ok",
-      "installs": 390,
-      "days": 21
+      "installs": 408,
+      "days": 22
     },
     {
       "group": "Today's Front Pages",
       "status": "ok",
-      "installs": 112,
-      "days": 20
+      "installs": 120,
+      "days": 22
     },
     {
       "group": "P3",
       "status": "ok",
       "installs": 22,
-      "days": 21
+      "days": 22
     },
     {
       "group": "Quiet Collection",
@@ -29,14 +29,14 @@
     {
       "group": "Self Speak",
       "status": "ok",
-      "installs": 184,
-      "days": 20
+      "installs": 188,
+      "days": 21
     },
     {
       "group": "Footsteps with Jesus",
       "status": "ok",
-      "installs": 52,
-      "days": 21
+      "installs": 56,
+      "days": 22
     }
   ]
 }
