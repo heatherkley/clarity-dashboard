@@ -1068,6 +1068,10 @@
       "2026-12-29": {
         "sessions": 18,
         "users": 13
+      },
+      "2026-12-30": {
+        "sessions": 40,
+        "users": 23
       }
     },
     "P3": {
@@ -2564,6 +2568,10 @@
       "2026-12-29": {
         "sessions": 69,
         "users": 62
+      },
+      "2026-12-30": {
+        "sessions": 48,
+        "users": 42
       }
     },
     "Self Speak": {
@@ -4580,6 +4588,10 @@
       "2026-12-29": {
         "sessions": 25,
         "users": 23
+      },
+      "2026-12-30": {
+        "sessions": 22,
+        "users": 20
       }
     },
     "Today's Front Pages": {
@@ -5678,6 +5690,10 @@
       "2026-12-29": {
         "sessions": 3171,
         "users": 2842
+      },
+      "2026-12-30": {
+        "sessions": 4301,
+        "users": 3914
       }
     }
   },
@@ -7900,6 +7916,14 @@
         "revenue": 72.9,
         "subscribers": 14,
         "trials": 1
+      },
+      "2026-12-30": {
+        "churn_rate": 0.0,
+        "churned": 0,
+        "mrr": 65.8,
+        "revenue": 72.9,
+        "subscribers": 13,
+        "trials": 0
       }
     },
     "Shift": {
@@ -10120,6 +10144,14 @@
         "revenue": 1840.0,
         "subscribers": 163,
         "trials": 36
+      },
+      "2026-12-30": {
+        "churn_rate": 0.0,
+        "churned": 0,
+        "mrr": 1864.1,
+        "revenue": 1859.3,
+        "subscribers": 161,
+        "trials": 34
       }
     }
   }
